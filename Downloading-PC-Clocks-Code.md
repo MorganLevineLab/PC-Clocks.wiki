@@ -1,5 +1,9 @@
 # Downloading is simple! 
-## (Just make sure everything is organized and saved properly.)
+(Just make sure everything is organized and saved properly.)
+
+***
+
+**Instructions:**
 
 1. Please clone or download the zip file of this Github Repository.
 
