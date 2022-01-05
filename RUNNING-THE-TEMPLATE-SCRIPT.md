@@ -30,7 +30,7 @@ If you would like to try out the code with some example data rather than your ow
 ## Running the code  
 This template implements the simplest to operate version of our code by utilizing our two functions. To see more details about the functions, _see their respective wiki pages_.  
 
-**FIRST** get the PC Clock values for each sample. [HELP](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks)  
+**FIRST** get the PC Clock values for each sample. [MORE INFO](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks)  
 
 > `PCClock_DNAmAge <- calcPCClocks(path_to_PCClocks_directory = clocksDir,
                                      datMeth = datMeth,
@@ -38,7 +38,7 @@ This template implements the simplest to operate version of our code by utilizin
 >  
 > This implements the calcPCClocks function. When it runs, **it is going to prompt you to type into the console the name of the SampleID column from the datPheno frame matching the rownames in datMeth**. This is a check to ensure that your values will properly correspond and be appended to the datPheno frame properly to make "PCClock_DNAmAge".  
 
-**SECOND** you can add the accelerations of the PC Clocks to your new data frame. [HELP](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks_accel)  
+**SECOND** you can add the accelerations of the PC Clocks to your new data frame. [MORE INFO](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks_accel)  
 
 > `PCClock_DNAmAge <- calcPCClocks_Accel(PCClock_DNAmAge)`  
 >  
