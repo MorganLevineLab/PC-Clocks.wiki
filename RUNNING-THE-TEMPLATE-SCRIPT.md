@@ -30,7 +30,7 @@ If you would like to try out the code with some example data rather than your ow
 ## Running the code  
 This template implements the simplest to operate version of our code by utilizing our two functions. To see more details about the functions, _see their respective wiki pages_.  
 
-**FIRST** get the PC Clock values for each sample.  
+**FIRST** get the PC Clock values for each sample. [HELP](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks)  
 
 > `PCClock_DNAmAge <- calcPCClocks(path_to_PCClocks_directory = clocksDir,
                                      datMeth = datMeth,
