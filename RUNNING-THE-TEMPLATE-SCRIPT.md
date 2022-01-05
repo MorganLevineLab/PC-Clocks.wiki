@@ -28,7 +28,7 @@ If you would like to try out the code with some example data rather than your ow
 > _Lehne B, Drong AW, Loh M, Zhang W, Scott WR, Tan ST, Afzal U, Scott J, Jarvelin MR, Elliott P, McCarthy MI, Kooner JS, Chambers JC. A coherent approach for analysis of the Illumina HumanMethylation450 BeadChip improves data quality and performance in epigenome-wide association studies. Genome Biol. 2015 Feb 15;16(1):37. doi: 10.1186/s13059-015-0600-x. Erratum in: Genome Biol. 2016;17:73. PMID: 25853392; PMCID: PMC4365767._  
 
 ## Running the code  
-This template implements the simplest to operate version of our code by utilizing our two functions. To see more details about the functions, _see their [respective wiki pages](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS)_.  
+This template implements the simplest to operate version of our code by utilizing our two functions. To see more details about the functions, _see their [wiki page](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS)_.  
 
 **FIRST** get the PC Clock values for each sample. [MORE INFO](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS#calcpcclocks)  
 
