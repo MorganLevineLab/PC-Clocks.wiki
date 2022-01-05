@@ -6,8 +6,9 @@ _**A computational solution for bolstering reliability of epigenetic clocks: Imp
 ***
 
 This wiki has pages to help you with:  
-* Downloading (installation) 
-* Use  
+* [Downloading](https://github.com/MorganLevineLab/PC-Clocks/wiki/INSTALLATION#downloading-is-simple) (installation) 
+* [Use](https://github.com/MorganLevineLab/PC-Clocks/wiki/RUNNING-THE-TEMPLATE-SCRIPT)
+* Understanding our [Functions](https://github.com/MorganLevineLab/PC-Clocks/wiki/FUNCTION-EXPLANATIONS)
 * Sample Data 
 * Further Explanations from our paper  
 * Citations and acknowledgements to the original clock and dataset publications  
