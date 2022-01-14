@@ -17,6 +17,8 @@ These functions are responsible for calculating the PC Clocks, and getting the a
 1. The Methylation Beta Values (we refer to this as **datMeth**)  
 2. The Clinical/ Demographic data (we refer to this as **datPheno**)  
 
+> **PLEASE NOTE** that if you have multiple tissues and have missing CpGs (and will thus need to run imputation) that you should separate the tissues into separate dataframes and run each tissue through the functions separately so that imputation is performed separately in each tissue.
+
 > * Please note that the formatting of these data frames is important! The order of samples row-wise in each of the 2 data frames is the same. (e.g. if Patient 1's methylation is row 1 of the datMeth frame, their clinical or demographic information is row 1 of datPheno.  
 > * Also, be advised that you should have row names (sample Identifiers) and column names (CpG identities) for datMeth.  
 > * Further, in order to properly calculate the PC Clocks and Age Acceleration, you must have a datPheno column named 'Age' and a column named 'Female' (where Females = 1, and Males = 0). Capitals on column names are required.  
